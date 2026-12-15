@@ -1,21 +1,56 @@
 
 import React from "react";
 import Header from "./components/Header";
-import StudentList from "./components/StudentList";
 import Footer from "./components/Footer";
-import "./App.css";
+import StudentList from "./components/StudentList";
 
 function App() {
+  const students = [
+    {
+      name: "Pallabi Prasad",
+      roll: "231001102459",
+      department: "BCA",
+      semester: 7,
+      cgpa: 8.12
+    },
+    {
+      name: "Rahul Sharma",
+      roll: "231001102460",
+      department: "BCA",
+      semester: 7,
+      cgpa: 8.45
+    },
+    {
+      name: "Priya Das",
+      roll: "231001102461",
+      department: "BCA",
+      semester: 7,
+      cgpa: 8.76
+    },
+    {
+      name: "Amit Roy",
+      roll: "231001102462",
+      department: "BCA",
+      semester: 7,
+      cgpa: 7.95
+    },
+    {
+      name: "Sneha Gupta",
+      roll: "231001102463",
+      department: "BCA",
+      semester: 7,
+      cgpa: 9.01
+    }
+  ];
+
   return (
-    <div className="app">
+    <div>
       <Header />
-      <main>
-        <h1>Student Information Portal</h1>
-        <StudentList />
-      </main>
+      <StudentList students={students} />
       <Footer />
     </div>
   );
 }
 
 export default App;
+
