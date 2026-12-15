@@ -3,6 +3,7 @@ import React, { useState } from "react";
 import ShowHide from "./ShowHide";
 import StudentForm from "./StudentForm";
 import TodoList from "./TodoList";
+import Calculator from "./Calculator";
 
 function App() {
   const [count, setCount] = useState(0);
@@ -16,6 +17,8 @@ function App() {
 <StudentForm />
       <hr />
 <TodoList />
+      <hr />
+<Calculator />
       <h2>Count: {count}</h2>
 
       <button onClick={() => setCount(count + 1)}>
