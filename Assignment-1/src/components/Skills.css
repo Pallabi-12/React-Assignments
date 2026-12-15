@@ -1,0 +1,28 @@
+.skills-container {
+  max-width: 56rem;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.skill-card {
+  cursor: default;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 0.75rem;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 0.75rem 1.5rem;
+  font-weight: 500;
+  color: #e2e8f0;
+  transition: transform 0.3s ease, border-color 0.3s ease, background-color 0.3s ease,
+    color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-0.25rem);
+  border-color: rgba(52, 211, 153, 0.5);
+  background: rgba(16, 185, 129, 0.1);
+  color: #6ee7b7;
+  box-shadow: 0 10px 20px -8px rgba(16, 185, 129, 0.2);
+}
