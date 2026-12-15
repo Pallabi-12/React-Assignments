@@ -1,5 +1,6 @@
 
 import React, { useState } from "react";
+import "./style.css";
 
 function App() {
   const [employees, setEmployees] = useState([
@@ -35,10 +36,10 @@ function App() {
   }
 
   return (
-    <div>
+    <div className="container">
       <h1>Employee Directory</h1>
 
-      <h3>Total Employees: {employees.length}</h3>
+    <h3 className="stats">Total Employees: {employees.length}</h3>
 
       <button onClick={addEmployee}>Add Employee</button>
 
@@ -61,10 +62,10 @@ function App() {
       </select>
 
       {filteredEmployees.map((emp) => (
-        <div key={emp.id}>
+        <div className="employee" key={emp.id}>
           <h3>{emp.name}</h3>
           <p>Department: {emp.department}</p>
-          <button onClick={() => deleteEmployee(emp.id)}>
+          <button className="delete" onClick={() => deleteEmployee(emp.id)}>
             Delete
           </button>
         </div>
