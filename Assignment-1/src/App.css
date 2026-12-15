@@ -1,0 +1,6 @@
+.app {
+  min-height: 100vh;
+  background: #020617;
+  color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+}

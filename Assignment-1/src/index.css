@@ -1,0 +1,102 @@
+/* Global styles: dark theme, emerald accents, shared section + button primitives */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background: #020617;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* Shared section layout */
+.section {
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 6rem 1.5rem;
+  scroll-margin-top: 5rem;
+}
+
+.small-heading {
+  margin: 0 0 0.75rem;
+  text-align: center;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.25em;
+  color: #34d399;
+}
+
+.section h2 {
+  margin: 0 0 3rem;
+  text-align: center;
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.section h2 span {
+  background: linear-gradient(90deg, #34d399, #5eead4);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Shared buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-radius: 9999px;
+  padding: 0.75rem 1.5rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.btn svg {
+  transition: transform 0.2s ease;
+}
+
+.btn:hover svg {
+  transform: translateX(0.25rem);
+}
+
+.btn-primary {
+  background: #10b981;
+  color: #020617;
+}
+
+.btn-primary:hover {
+  background: #34d399;
+  box-shadow: 0 10px 25px -5px rgba(16, 185, 129, 0.35);
+}
+
+.btn-outline {
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+}
+
+.btn-outline:hover {
+  border-color: #34d399;
+  color: #34d399;
+}
+
+@media (min-width: 640px) {
+  .section h2 {
+    font-size: 2.25rem;
+  }
+}
