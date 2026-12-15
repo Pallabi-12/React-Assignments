@@ -5,6 +5,7 @@ import StudentForm from "./StudentForm";
 import TodoList from "./TodoList";
 import Calculator from "./Calculator";
 import StudentManagement from "./StudentManagement";
+import TodoSpread from "./TodoSpread";
 
 function App() {
   const [count, setCount] = useState(0);
@@ -22,6 +23,8 @@ function App() {
 <Calculator />
       <hr />
 <StudentManagement />
+      <hr />
+<TodoSpread />
       <h2>Count: {count}</h2>
 
       <button onClick={() => setCount(count + 1)}>
